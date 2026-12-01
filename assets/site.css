@@ -69,3 +69,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:24px}
 .probs .card{margin:0;border-top:3px solid var(--orange)}
 .probs .card b{color:var(--navy);font-size:15px}
 .probs .card p{margin:6px 0 0;font-size:14px;color:#333A46}
+/* 기존 양식 페이지 */
+.legacy{display:flex;flex-direction:column;gap:12px}
+.legacy .col-head{border-top-color:#6B7280}
+.legacy .pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;max-width:1100px}
+.legacy .pages img{width:100%;height:auto;display:block;background:#fff;box-shadow:0 2px 12px rgba(27,47,85,.15);border-radius:4px}
