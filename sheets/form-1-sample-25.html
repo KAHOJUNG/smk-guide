@@ -10,7 +10,7 @@ body{margin:0;background:#ffffff}
 .tbd{background:#FFF1CC;color:#7A4B00;border:1px dashed #B8862B;border-radius:3px;padding:0 4px;white-space:nowrap}
 .chip{display:inline-block;border:1px solid #CFDADA;border-radius:14px;padding:1px 9px;font-size:13px;color:#0B4F4F;background:#ffffff;white-space:nowrap}
 .p{font-size:13.5px;line-height:1.6;color:#333A46}
-.row{display:flex;border-top:1px solid #DDE3E3;padding:12px 0}
+.row{display:flex;border-top:1px solid #DDE3E3;padding:14px 0;flex:1 0 auto}
 .rail{width:96px;flex-shrink:0;padding-right:12px;font-size:13px;font-weight:900;color:#0B4F4F;line-height:1.35}
 .body{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px}
 .track{flex:1;height:14px;border-radius:3px;background:#EEF2F2;position:relative;overflow:hidden}
@@ -49,7 +49,7 @@ a{color:#0B4F4F}a:hover{color:#C2410C}
 <div style="background: #EAF4F3; border-radius: 6px; padding: 7px 10px"><div style="font-size: 13px; font-weight: 700; color: #0E6E6E">이 기술</div><div class="p" style="font-size: 13px; line-height: 1.7"><div><b style="color: #0E6E6E">①</b> 1~2mm 가는 줄에 씨조개가 붙음</div><div><b style="color: #0E6E6E">②</b> 빛 가림막이 햇빛·마름을 막음</div><div><b style="color: #0E6E6E">③</b> 망사 주머니가 떨어진 조개를 받음</div></div></div>
 <div style="font-size: 13px; line-height: 1.5"><b style="color: #0E6E6E; margin-right: 6px">효과</b>따개비는 자라며 떨어져 원하는 조개만 모이고, 가벼워 파도에 강합니다.</div>
 </div>
-<div style="width: 300px; flex-shrink: 0; display: flex; flex-direction: column"><div style="font-size: 13px; font-weight: 900; color: #0B4F4F; margin-bottom: 4px">▸ 대표 그림</div><div style="flex: 1; display: flex; align-items: center"><svg width="100%" viewBox="0 0 440 250" role="img" aria-label="얽힌 가는 줄에 바지락 씨조개가 붙고, 빛 가림 조각막이 그늘을 만들며, 망사 주머니가 떨어진 조개를 받아내는 채묘장치 구조" xmlns="http://www.w3.org/2000/svg" style="display: block">
+<div style="width: 340px; flex-shrink: 0; display: flex; flex-direction: column"><div style="font-size: 13px; font-weight: 900; color: #0B4F4F; margin-bottom: 4px">▸ 대표 그림</div><div style="flex: 1; display: flex; align-items: center"><svg width="100%" viewBox="0 0 440 250" role="img" aria-label="얽힌 가는 줄에 바지락 씨조개가 붙고, 빛 가림 조각막이 그늘을 만들며, 망사 주머니가 떨어진 조개를 받아내는 채묘장치 구조" xmlns="http://www.w3.org/2000/svg" style="display: block">
 <defs><marker id="ah25" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="0" y="0" width="440" height="250" rx="10" fill="#F6F7FA"/>
 <rect x="0" y="204" width="440" height="46" fill="#E3D5C3"/>
@@ -77,40 +77,18 @@ a{color:#0B4F4F}a:hover{color:#C2410C}
 </div>
 </div>
 <div class="row">
-<div class="rail">성능 비교</div>
-<div class="body">
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px"><div style="display: flex; flex-direction: column; gap: 4px">
-<div style="font-size: 13px; font-weight: 700">장치당 채집량 (개)</div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #6B7280">지금</span><span style="flex: 1; color: #5A6372">자연 채취</span></div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #0E6E6E; font-weight: 700">이 기술</span><span style="flex: 1"><span class="tbd">확인 중</span> <span style="color: #7A8787">· 확인되면 막대로 표시</span></span></div>
-</div><div style="display: flex; flex-direction: column; gap: 4px">
-<div style="font-size: 13px; font-weight: 700">채집 후 생존율 (%)</div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #6B7280">지금</span><span style="flex: 1; color: #5A6372">—</span></div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #0E6E6E; font-weight: 700">이 기술</span><span style="flex: 1"><span class="tbd">확인 중</span> <span style="color: #7A8787">· 확인되면 막대로 표시</span></span></div>
-</div></div>
-<div class="p" style="font-size: 13px">설치한 갯벌에서 바로 씨조개를 확보하는 방식입니다. 시험 장소·기간 <span class="tbd">연구자 확인</span></div>
-</div>
-</div>
-<div class="row">
-<div class="rail">검증 단계</div>
-<div class="body">
-<div style="display: flex; gap: 3px"><span class="trl done">1</span><span class="trl done">2</span><span class="trl done">3</span><span class="trl done">4</span><span class="trl done">5</span><span class="trl done">6</span><span class="trl">7</span><span class="trl">8</span><span class="trl">9</span></div>
-<div style="font-size: 13px; line-height: 1.6"><b style="color: #0E6E6E">TRL 6</b> · 완료 시제품 제작 · 다음 갯벌 시험 → 어장 보급 <span class="tbd">현장 시험 근거 연구자 확인</span></div>
-</div>
-</div>
-<div class="row">
 <div class="rail">이런 기업에<br>필요합니다</div>
 <div class="body">
 <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px"><div class="cell" style="background: #ffffff; border: 1px solid #DDE3E3"><b style="color: #10201F; font-weight: 700; font-size: 13.5px">패류 양식 어촌계</b>종패 구입비가 부담될 때</div><div class="cell" style="background: #ffffff; border: 1px solid #DDE3E3"><b style="color: #10201F; font-weight: 700; font-size: 13.5px">양식 기자재 업체</b>갯벌용 신제품이 필요할 때</div><div class="cell" style="background: #ffffff; border: 1px solid #DDE3E3"><b style="color: #10201F; font-weight: 700; font-size: 13.5px">지자체·수산 연구기관</b>종패 자급 사업을 할 때</div></div>
 <div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center"><span style="font-size: 13px; font-weight: 700; color: #5A6B6B">수요 근거</span><span class="chip">경기도 바지락 생산 7년새 <b>90.6%↓</b>(2025)</span><span class="chip">바지락 치패 수입 <b>5,434톤</b>(2019)</span><span class="chip"><span class="tbd">최신 수입량 확인</span></span></div>
-<div style="font-size: 13px; line-height: 1.5"><b style="color: #5A6B6B; margin-right: 6px">기대 효과</b>수입 종패 구입비 절감 <span class="tbd">금액 확인</span> · 수입 종패를 통한 외래 질병 유입 차단</div>
+<div style="font-size: 13px; line-height: 1.5"><b style="color: #5A6B6B; margin-right: 6px">기대 효과</b>수입 종패 구입비 절감 · 수입 종패를 통한 외래 질병 유입 차단</div>
 </div>
 </div>
 <div class="row">
 <div class="rail">적용 방법</div>
 <div class="body">
 <div style="font-size: 13px; font-weight: 700">갯벌 어장에 그물망형 장치로 설치</div>
-<div class="p">줄을 규칙적으로 짤 필요가 없어 일반 어망 소재로 간단히 만들 수 있습니다. 설치 시기·밀도 <span class="tbd">확인</span></div>
+<div class="p">줄을 규칙적으로 짤 필요가 없어 일반 어망 소재로 간단히 만들 수 있습니다.</div>
 </div>
 </div>
 <div class="row">
@@ -132,7 +110,7 @@ a{color:#0B4F4F}a:hover{color:#C2410C}
 <div class="rail" style="width: 84px">이전 범위</div>
 <div style="flex: 1; display: flex; flex-direction: column; gap: 5px">
 <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #0E6E6E; color: #fff; border-color: #0E6E6E">● 특허 <b>포함</b></span><span class="chip" style="">○ 제작 노하우 <b>협의</b></span><span class="chip" style="">○ 현장 시험 데이터 <b>협의</b></span><span class="chip" style="">○ 설치 기술지도 <b>협의</b></span></div>
-<div style="font-size: 13px; color: #5A6B6B">실시 형태: 통상·전용 협의 <span class="tbd">기관 확인</span></div>
+<div style="font-size: 13px; color: #5A6B6B">실시 형태: 협의</div>
 </div>
 </div>
 <div style="width: 220px; border-left: 1px solid #DDE3E3; padding-left: 14px; display: flex; flex-direction: column; gap: 3px">

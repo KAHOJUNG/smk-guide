@@ -10,7 +10,7 @@ body{margin:0;background:#ffffff}
 .tbd{background:#FFF1CC;color:#7A4B00;border:1px dashed #B8862B;border-radius:3px;padding:0 4px;white-space:nowrap}
 .chip{display:inline-block;border:1px solid #CFDADA;border-radius:14px;padding:1px 9px;font-size:13px;color:#0B4F4F;background:#ffffff;white-space:nowrap}
 .p{font-size:13.5px;line-height:1.6;color:#333A46}
-.row{display:flex;border-top:1px solid #DDE3E3;padding:12px 0}
+.row{display:flex;border-top:1px solid #DDE3E3;padding:14px 0;flex:1 0 auto}
 .rail{width:96px;flex-shrink:0;padding-right:12px;font-size:13px;font-weight:900;color:#0B4F4F;line-height:1.35}
 .body{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px}
 .track{flex:1;height:14px;border-radius:3px;background:#EEF2F2;position:relative;overflow:hidden}
@@ -49,7 +49,7 @@ a{color:#0B4F4F}a:hover{color:#C2410C}
 <div style="background: #EAF4F3; border-radius: 6px; padding: 7px 10px"><div style="font-size: 13px; font-weight: 700; color: #0E6E6E">이 기술</div><div class="p" style="font-size: 13px; line-height: 1.7"><div><b style="color: #0E6E6E">①</b> 드론이 돌아가는 날개의 떨림을 잼</div><div><b style="color: #0E6E6E">②</b> 떨림을 주파수로 바꿈</div><div><b style="color: #0E6E6E">③</b> 설계도 기반 모델로 학습한 AI가 판정</div></div></div>
 <div style="font-size: 13px; line-height: 1.5"><b style="color: #0E6E6E; margin-right: 6px">효과</b>손상 종류·위치·길이까지 객관적으로 판정합니다.</div>
 </div>
-<div style="width: 300px; flex-shrink: 0; display: flex; flex-direction: column"><div style="font-size: 13px; font-weight: 900; color: #0B4F4F; margin-bottom: 4px">▸ 대표 그림</div><div style="flex: 1; display: flex; align-items: center"><svg width="100%" viewBox="0 0 440 250" role="img" aria-label="드론이 돌아가는 풍력 날개의 떨림을 재고, 떨림을 주파수로 바꿔 학습된 AI가 손상 종류와 위치를 판정하는 흐름" xmlns="http://www.w3.org/2000/svg" style="display: block">
+<div style="width: 340px; flex-shrink: 0; display: flex; flex-direction: column"><div style="font-size: 13px; font-weight: 900; color: #0B4F4F; margin-bottom: 4px">▸ 대표 그림</div><div style="flex: 1; display: flex; align-items: center"><svg width="100%" viewBox="0 0 440 250" role="img" aria-label="드론이 돌아가는 풍력 날개의 떨림을 재고, 떨림을 주파수로 바꿔 학습된 AI가 손상 종류와 위치를 판정하는 흐름" xmlns="http://www.w3.org/2000/svg" style="display: block">
 <defs><marker id="ah22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="0" y="0" width="440" height="250" rx="10" fill="#F6F7FA"/>
 <line x1="70" y1="244" x2="70" y2="110" stroke="#8A93A3" stroke-width="6" stroke-linecap="round"/>
@@ -82,33 +82,11 @@ a{color:#0B4F4F}a:hover{color:#C2410C}
 </div>
 </div>
 <div class="row">
-<div class="rail">성능 비교</div>
-<div class="body">
-<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px"><div style="display: flex; flex-direction: column; gap: 4px">
-<div style="font-size: 13px; font-weight: 700">점검용 발전 정지 (회)</div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #6B7280">지금</span><div class="track"><div style="width: 100%; height: 100%; background: #C9CED6"></div></div><span style="width: 72px; color: #5A6372">정지 후 분해</span></div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #0E6E6E; font-weight: 700">이 기술</span><div class="track"></div><span style="width: 72px; color: #0E6E6E"><b>0회</b></span></div>
-</div><div style="display: flex; flex-direction: column; gap: 4px">
-<div style="font-size: 13px; font-weight: 700">판정 정확도 (%)</div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #6B7280">지금</span><span style="flex: 1; color: #5A6372">육안 판독</span></div>
-<div style="display: flex; align-items: center; gap: 8px; font-size: 13px"><span style="width: 44px; color: #0E6E6E; font-weight: 700">이 기술</span><span style="flex: 1"><span class="tbd">확인 중</span> <span style="color: #7A8787">· 확인되면 막대로 표시</span></span></div>
-</div></div>
-<div class="p" style="font-size: 13px">손상 위치와 길이를 알려 줘 정비 범위를 미리 정할 수 있습니다. 시험 조건 <span class="tbd">기종·풍속 확인</span></div>
-</div>
-</div>
-<div class="row">
-<div class="rail">검증 단계</div>
-<div class="body">
-<div style="display: flex; gap: 3px"><span class="trl done">1</span><span class="trl done">2</span><span class="trl done">3</span><span class="trl done">4</span><span class="trl done">5</span><span class="trl done">6</span><span class="trl">7</span><span class="trl">8</span><span class="trl">9</span></div>
-<div style="font-size: 13px; line-height: 1.6"><b style="color: #0E6E6E">TRL 6</b> · 완료 해석·학습 · 다음 드론 실측 → 실증 단지 <span class="tbd">현장 시험 근거 연구자 확인</span></div>
-</div>
-</div>
-<div class="row">
 <div class="rail">이런 기업에<br>필요합니다</div>
 <div class="body">
 <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px"><div class="cell" style="background: #ffffff; border: 1px solid #DDE3E3"><b style="color: #10201F; font-weight: 700; font-size: 13.5px">풍력 발전·운영사</b>점검 정지가 부담될 때</div><div class="cell" style="background: #ffffff; border: 1px solid #DDE3E3"><b style="color: #10201F; font-weight: 700; font-size: 13.5px">드론 점검 서비스 기업</b>판독을 자동화하고 싶을 때</div><div class="cell" style="background: #ffffff; border: 1px solid #DDE3E3"><b style="color: #10201F; font-weight: 700; font-size: 13.5px">블레이드 제조·정비사</b>손상 위치를 빨리 알 때</div></div>
 <div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center"><span style="font-size: 13px; font-weight: 700; color: #5A6B6B">수요 근거</span><span class="chip">국내 풍력 누적 <b>2.4GW</b>(2025)</span><span class="chip">2035년 목표 약 <b>37GW</b></span><span class="chip">해상풍력 2030년 목표 <b>14.3GW</b></span></div>
-<div style="font-size: 13px; line-height: 1.5"><b style="color: #5A6B6B; margin-right: 6px">기대 효과</b>점검 때문에 발전을 멈추는 시간 감소 · 고가 부품인 날개의 파손 예방 <span class="tbd">절감액 확인</span></div>
+<div style="font-size: 13px; line-height: 1.5"><b style="color: #5A6B6B; margin-right: 6px">기대 효과</b>점검 때문에 발전을 멈추는 시간 감소 · 고가 부품인 날개의 파손 예방</div>
 </div>
 </div>
 <div class="row">
@@ -137,7 +115,7 @@ a{color:#0B4F4F}a:hover{color:#C2410C}
 <div class="rail" style="width: 84px">이전 범위</div>
 <div style="flex: 1; display: flex; flex-direction: column; gap: 5px">
 <div style="display: flex; gap: 6px; flex-wrap: wrap"><span class="chip" style="background: #0E6E6E; color: #fff; border-color: #0E6E6E">● 특허 <b>포함</b></span><span class="chip" style="">○ 손상 모델·학습 데이터 <b>협의</b></span><span class="chip" style="">○ 판정 SW 코드 <b>협의</b></span><span class="chip" style="">○ 기술지도 <b>협의</b></span></div>
-<div style="font-size: 13px; color: #5A6B6B">함께 이전: 블레이드 피로 수명 예측 특허(10-2099614) · 실시 형태 <span class="tbd">기관 확인</span></div>
+<div style="font-size: 13px; color: #5A6B6B">함께 이전: 블레이드 피로 수명 예측 특허(10-2099614) · 실시 형태: 협의</div>
 </div>
 </div>
 <div style="width: 220px; border-left: 1px solid #DDE3E3; padding-left: 14px; display: flex; flex-direction: column; gap: 3px">
