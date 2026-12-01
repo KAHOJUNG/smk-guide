@@ -3,79 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>기획 방향 | SMK 작성 가이드</title>
+<title>1단계 문제점 도출 | SMK 작성 가이드</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 
 </head>
 <body class="">
-<header class="top"><a class="brand" href="index.html">SMK 작성 가이드</a><nav><a href="index.html" class="cur">기획 방향</a><a href="items.html">작성 항목</a><a href="legacy.html">기존 양식</a><a href="form-1.html">양식 1</a><a href="form-2.html">양식 2</a></nav></header>
-<main class="doc">
-<h1>SMK 기획 방향</h1>
-<p class="lead">기존 SMK 양식을 기업 입장에서 다시 검토하고, 그 결과를 바탕으로 항목을 기획했습니다. 검토했지만 뺀 항목과 그 이유도 함께 정리했습니다.</p>
+<header class="top"><a class="brand" href="index.html">SMK 작성 가이드</a><nav class="steps" aria-label="작업 단계"><a href="index.html" class="cur" aria-current="step"><span class="no">1</span>문제점 도출</a><span class="arr" aria-hidden="true">›</span><a href="plan.html"><span class="no">2</span>신규 SMK 기획</a><span class="arr" aria-hidden="true">›</span><a href="form-1.html"><span class="no">3</span>디자인</a></nav></header>
+<main class="doc wide-doc">
+<div class="step-head"><span class="step-no">1단계</span><h1>문제점 도출</h1></div>
+<p class="lead">기존 SMK를 기업 입장에서 다시 검토했습니다. 서로 다른 기존 양식 2종에, 검토에서 드러난 문제를 번호 상자로 표시했습니다. 번호는 아래 '문제점 8가지'의 번호와 같습니다. 오른쪽 목록에 마우스를 올리면 해당 위치가 강조됩니다.</p>
 
-<h2>1. 기존 SMK 양식과 검토 방법</h2>
-<p>기존 SMK는 2쪽 정형 양식으로, 칸이 다음 순서로 고정되어 있었습니다.</p>
-<div class="layout">
-<div>1쪽: 번호·소속·연구자 / 기술명 / 기술 요약 / 기술 개요 및 특장점(핵심 한 줄 + 불릿 + 대표도면)</div>
-<div>2쪽: TRL / 기존 기술 대비 개선점 / 시장 동향(문장 + 막대그래프) / 응용 분야(사진) / 지식재산권 현황 / 기술문의</div>
-</div>
-<p>이 양식으로 만든 기존 SMK 40건을 <b>기업 입장에서 다시 검토</b>했습니다. SMK를 받는 사람이 대표인지, 연구원인지, 기획·IP 담당인지에 따라 무엇을 먼저 보고 무엇이 더 필요할지를 따져 보고, 적힌 특허는 특허DB로 다시 조회했습니다.</p>
+<h2>1. 검토 방법</h2>
 <table>
+<tr><th>검토 대상</th><td>기존 SMK 40건(2쪽 정형 양식)과 다른 기관의 1쪽 양식</td></tr>
 <tr><th>검토 관점</th><td>대표·임원, R&amp;D 실무자, 기획·신사업 담당, 창업자, IP·법무 담당, 생산·품질 담당</td></tr>
 <tr><th>살펴본 것</th><td>SMK를 받았을 때 처음 눈이 가는 칸, 도입을 판단하는 데 더 필요한 정보, 필요한 특허 정보, 상담으로 이어지게 하거나 막는 요소</td></tr>
-<tr><th>함께 확인한 것</th><td>기존 SMK 40건에 적힌 특허를 특허DB로 다시 조회하고, 문구·통계·그림을 서로 대조</td></tr>
+<tr><th>함께 확인한 것</th><td>적힌 특허를 특허DB로 다시 조회하고, SMK끼리 문구·통계·그림을 대조</td></tr>
 </table>
 
-<h2>2. 검토에서 드러난 기존 SMK의 문제점</h2>
-<div class="probs">
-<div class="card"><b>① 성능을 숫자로 알 수 없다</b><p>기업이 가장 먼저 확인하려는 것은 시험 조건이 붙은 정량 성능입니다. 그런데 기존 SMK에는 "향상", "우수"만 있고 수치는 거의 없었습니다. TRL도 실제 검증 단계와 맞는지 확인할 근거가 없었습니다.</p></div>
-<div class="card"><b>② 우리 회사에 무슨 이득인지 모르겠다</b><p>대표에게 필요한 것은 기대 효과·경제성과 "우리 회사에서는 이렇게 쓴다"는 적용 상황입니다. 기술명·요약이 특허 용어 그대로라 처음 받은 대표가 "그래서 무엇이 좋아지는지" 알기 어려웠습니다.</p></div>
-<div class="card"><b>③ 시장 숫자가 우리 문제와 상관없다</b><p>기존 시장 동향은 대부분 2019~2021년 세계 시장 규모였습니다. 기획 담당에게는 국내 수요와 도입 사례가 더 설득력 있습니다.</p></div>
-<div class="card"><b>④ 적용하려면 무엇이 필요한지 없다</b><p>현장 실무자는 필요 설비·적용 요건·인허가를 먼저 묻지만, 기존 양식에는 이를 적을 칸이 없었습니다.</p></div>
-<div class="card"><b>⑤ 무엇을 넘겨받는지 모르겠다</b><p>특허만인지, 노하우·데이터·기술지도까지인지, 실시권은 어떤 형태인지 알 수 없었습니다. 특허 없이 노하우만 있는 기술에서는 더 중요합니다.</p></div>
-<div class="card"><b>⑥ 권리 정보를 믿기 어렵다</b><p>권리 상태와 기준일, 청구항 요지가 없었습니다. 다시 조회해 보니 40건 중 5건이 소멸·취하·양도 상태였고 특허번호 오기도 2건 있었습니다. 이런 오류가 하나라도 보이면 기업은 상담 자체를 망설이게 됩니다.</p></div>
-<div class="card"><b>⑦ 다른 SMK와 내용이 겹친다</b><p>시장 문장·그래프·도면 설명·응용 분야를 다른 기술의 SMK에서 그대로 가져온 사례가 5건 있었습니다. 한 번 발견되면 묶음 전체의 신뢰가 떨어집니다.</p></div>
-<div class="card"><b>⑧ 처음 보는 칸은 그림과 비교</b><p>처음 눈이 가는 곳은 대표도면·사진과 기존 기술 대비 비교입니다. 그런데 기존 SMK의 그림은 특허 도면 그대로이거나 재사용된 경우가 있어 원리를 이해하는 데 도움이 되지 않았습니다.</p></div>
+<h2>2. 기존 SMK에 표시한 문제</h2>
+<p class="ann-note">연락처는 가렸습니다. 원본: <a href="legacy/orig-25.pdf" target="_blank" rel="noopener">25번 PDF</a> · <a href="legacy/orig-22.pdf" target="_blank" rel="noopener">22번 PDF</a> (같은 양식 A)</p>
+<section class="ann-design" id="design-a">
+<div class="ann-head"><h3>기존 양식 A · 2쪽 정형 양식</h3><p>군산대·건설기계부품연구원 SMK 40건이 쓴 양식. 예: 25번 갯벌양식을 위한 이매패류의 채묘장치</p></div>
+<div class="ann-row">
+<div class="ann-img"><img src="legacy/ann-25-1.png" alt="기존 SMK 1쪽" loading="lazy"><span class="mk" data-k="a0-0" style="left:13.16%;top:12.40%;width:72.71%;height:5.47%"><i>②</i></span><span class="mk" data-k="a0-1" style="left:24.89%;top:23.87%;width:68.80%;height:5.73%"><i>②</i></span><span class="mk" data-k="a0-2" style="left:25.33%;top:46.00%;width:70.67%;height:16.00%"><i>①</i></span><span class="mk" data-k="a0-3" style="left:46.22%;top:62.33%;width:31.29%;height:20.33%"><i>⑧</i></span></div>
+<div class="ann-side"><div class="ann-label">1쪽</div><ol class="ann-list"><li data-k="a0-0"><span class="num">②</span><div><b>기술명이 특허명 그대로</b><p>"갯벌양식을 위한 이매패류의 채묘장치" — 처음 보는 대표는 무엇이 좋아지는지 알기 어렵습니다.</p></div></li><li data-k="a0-1"><span class="num">②</span><div><b>기술 요약도 특허 문장</b><p>"치패를 선택적으로 부착시키고…" 전문용어가 그대로입니다.</p></div></li><li data-k="a0-2"><span class="num">①</span><div><b>좋아진다는 말뿐, 숫자가 없음</b><p>"부착 효율을 높일 수 있음", "대량 수집할 수 있음" — 얼마나 좋아지는지, 어떤 시험으로 확인했는지 없습니다.</p></div></li><li data-k="a0-3"><span class="num">⑧</span><div><b>특허 도면 그대로</b><p>부호(10·20·30)만 있는 도면이라 원리가 보이지 않습니다.</p></div></li></ol></div>
+</div><div class="ann-row">
+<div class="ann-img"><img src="legacy/ann-25-2.png" alt="기존 SMK 2쪽" loading="lazy"><span class="mk" data-k="a1-0" style="left:46.67%;top:4.27%;width:51.11%;height:3.47%"><i>①</i></span><span class="mk" data-k="a1-1" style="left:22.67%;top:13.67%;width:73.51%;height:16.20%"><i>①</i></span><span class="mk" data-k="a1-2" style="left:22.67%;top:33.33%;width:73.51%;height:17.67%"><i>③</i></span><span class="mk" data-k="a1-3" style="left:22.93%;top:54.67%;width:72.89%;height:15.00%"><i>④</i></span><span class="mk" data-k="a1-4" style="left:22.67%;top:80.33%;width:72.62%;height:6.67%"><i>⑥</i></span><span class="mk" data-k="a1-5" style="left:22.67%;top:87.73%;width:72.62%;height:6.00%"><i>⑤</i></span></div>
+<div class="ann-side"><div class="ann-label">2쪽</div><ol class="ann-list"><li data-k="a1-0"><span class="num">①</span><div><b>TRL 근거가 없음</b><p>TRL 6으로 표시했지만 어떤 시험까지 마쳤는지 설명이 없습니다.</p></div></li><li data-k="a1-1"><span class="num">①</span><div><b>기존 기술 대비도 말로만</b><p>"대량생산 및 비용 절감 효과가 있음" — 수치와 시험 조건이 없습니다.</p></div></li><li data-k="a1-2"><span class="num">③</span><div><b>우리 문제와 상관없는 시장 숫자</b><p>2017→2022 세계 양식기자재 시장(2019년 자료). 바지락 씨조개를 구하기 어려운 국내 문제의 크기가 아닙니다.</p></div></li><li data-k="a1-3"><span class="num">④</span><div><b>사진만 있고 적용 방법이 없음</b><p>어업·양식·기자재 사진 3장. 누가, 어디에, 어떻게 설치하는지, 필요한 조건이 없습니다.</p></div></li><li data-k="a1-4"><span class="num">⑥</span><div><b>권리 정보가 번호뿐</b><p>특허번호·특허명만 있고 등록 상태, 만료, 권리자, 기준일, 청구항 요지가 없습니다.</p></div></li><li data-k="a1-5"><span class="num">⑤</span><div><b>무엇을 넘겨받는지 없음</b><p>특허만인지, 노하우·기술지도까지인지, 실시 형태는 어떤지 적을 칸이 없습니다.</p></div></li></ol></div>
 </div>
+</section><section class="ann-design" id="design-b">
+<div class="ann-head"><h3>기존 양식 B · 1쪽 양식</h3><p>다른 기관이 쓴 1쪽 양식. 예: 01번 원자간력현미경 팁 및 이의 제조 방법</p></div>
+<div class="ann-row">
+<div class="ann-img"><img src="legacy/ann-01-1.png" alt="기존 SMK 1쪽" loading="lazy"><span class="mk" data-k="b0-0" style="left:18.22%;top:19.00%;width:70.22%;height:3.47%"><i>②</i></span><span class="mk" data-k="b0-1" style="left:17.78%;top:24.53%;width:79.56%;height:18.47%"><i>①</i></span><span class="mk" data-k="b0-2" style="left:1.60%;top:28.33%;width:13.33%;height:11.13%"><i>⑥</i></span><span class="mk" data-k="b0-3" style="left:17.78%;top:44.13%;width:79.56%;height:20.20%"><i>⑧</i></span><span class="mk" data-k="b0-4" style="left:21.33%;top:66.67%;width:49.78%;height:17.20%"><i>③</i></span><span class="mk" data-k="b0-5" style="left:18.22%;top:83.87%;width:36.18%;height:3.20%"><i>②</i></span><span class="mk gray" data-k="b0-6" style="left:18.22%;top:88.80%;width:62.67%;height:9.73%"><i>✕</i></span></div>
+<div class="ann-side"><div class="ann-label">1쪽</div><ol class="ann-list"><li data-k="b0-0"><span class="num">②</span><div><b>기술개요가 청구항 문장</b><p>"코팅층의 평균두께가 5 nm 이하인 주사탐침현미경 팁의 제조 방법" — 어디에 쓰는지 알 수 없습니다.</p></div></li><li data-k="b0-1"><span class="num">①</span><div><b>"우수한 효과"뿐, 비교 숫자가 없음</b><p>"분해능이 높음", "단차피복 특성이 우수" — 기존 대비 얼마나 나은지, 시험 조건이 없습니다.</p></div></li><li data-k="b0-2"><span class="num">⑥</span><div><b>QR은 특허 원문 연결뿐</b><p>앞면에 권리 상태·기준일이 없고, 링크가 바뀌면 관리가 어렵습니다.</p></div></li><li data-k="b0-3"><span class="num">⑧</span><div><b>부호가 남은 특허 문장과 도면</b><p>"코팅층(120)", 도면 부호 110·120 — 처음 보는 사람이 원리를 이해하기 어렵습니다.</p></div></li><li data-k="b0-4"><span class="num">③</span><div><b>세계 시장 그래프</b><p>2016~2024 세계 시장(2019년 자료). 도입할 기업이 겪는 문제의 크기가 아닙니다.</p></div></li><li data-k="b0-5"><span class="num">②</span><div><b>업종만 나열</b><p>"소재, 화학, 바이오, 전자, 반도체" — 어떤 기업이 어떤 상황에서 왜 써야 하는지 없습니다.</p></div></li><li data-k="b0-6"><span class="num gray">✕</span><div><b>지원사업 문의를 앞면에</b><p>"지원사업" 문의처를 앞면에 적어 연계를 약속하는 것처럼 읽히고, 연계가 안 되면 "왜 안 되냐"는 분쟁 소지가 있습니다. 새 SMK에서는 뺐습니다.</p></div></li></ol></div>
+</div><p class="ann-extra">이 양식에는 TRL(①)과 이전 범위(⑤)를 적을 칸 자체가 없습니다.</p>
+</section>
+
+<h2>3. 문제점 8가지</h2>
+<div class="probs"><div class="card"><b>① 성능을 숫자로 알 수 없다</b><p>기업이 가장 먼저 확인하려는 것은 시험 조건이 붙은 정량 성능인데, "향상", "우수"만 있고 수치는 거의 없었습니다. TRL도 실제 검증 단계와 맞는지 확인할 근거가 없었습니다.</p></div><div class="card"><b>② 우리 회사에 무슨 이득인지 모르겠다</b><p>기술명·요약이 특허 용어 그대로라, 처음 받은 대표가 "그래서 무엇이 좋아지는지", "우리 회사에서는 어떻게 쓰는지" 알기 어려웠습니다.</p></div><div class="card"><b>③ 시장 숫자가 우리 문제와 상관없다</b><p>시장 동향은 대부분 2019~2021년 세계 시장 규모였습니다. 기획 담당에게는 국내 수요와 대상 기업이 겪는 문제의 크기가 더 설득력 있습니다.</p></div><div class="card"><b>④ 적용하려면 무엇이 필요한지 없다</b><p>현장 실무자는 필요 설비·적용 요건·인허가를 먼저 묻지만, 이를 적을 칸이 없었습니다.</p></div><div class="card"><b>⑤ 무엇을 넘겨받는지 모르겠다</b><p>특허만인지, 노하우·데이터·기술지도까지인지, 실시권은 어떤 형태인지 알 수 없었습니다.</p></div><div class="card"><b>⑥ 권리 정보를 믿기 어렵다</b><p>권리 상태·기준일·청구항 요지가 없었습니다. 다시 조회하니 40건 중 5건이 소멸·취하·양도 상태였고 특허번호 오기도 2건 있었습니다.</p></div><div class="card"><b>⑦ 다른 SMK와 내용이 겹친다</b><p>시장 문장·그래프·도면 설명·응용 분야를 다른 기술의 SMK에서 그대로 가져온 사례가 5건 있었습니다. 한 장만 봐서는 보이지 않아 이미지에는 표시하지 않았습니다.</p></div><div class="card"><b>⑧ 그림이 원리를 보여 주지 못한다</b><p>처음 눈이 가는 곳은 그림과 비교인데, 그림이 부호만 있는 특허 도면 그대로이거나 재사용된 경우가 있어 원리를 이해하는 데 도움이 되지 않았습니다.</p></div></div>
 <p>역할마다 먼저 찾는 정보도 다릅니다. 대표는 10초 안에 "우리 회사 얘기인가"와 경제성을, R&amp;D 실무자는 성능·설비 요건을, 기획 담당은 국내 수요를, IP 담당은 권리와 실시권을 찾습니다.</p>
 
-<h2>3. 검토를 바탕으로 기획한 항목</h2>
-<table>
-<tr><th>기업에 필요한 것</th><th>기획한 항목</th></tr>
-<tr><td>무엇이 좋아지는지 바로 (②)</td><td><b>2 타이틀</b>: 쉬운 말 제목 + 핵심 가치 한 줄</td></tr>
-<tr><td>기존 기술 대비 비교 (⑧)</td><td><b>3 기술 설명</b>: 기존 문제 → 해결 방법(그림 번호와 같게) → 효과</td></tr>
-<tr><td>처음 보는 칸은 그림 (⑧)</td><td><b>4 대표 그림</b>: 기술 설명을 뒷받침하는 원리 그림을 독립 항목으로</td></tr>
-<tr><td>시험 조건이 있는 정량 성능 (①)</td><td><b>5 성능 비교</b>: 지금 → 이 기술, 시험 조건. 확인 전에는 빈칸</td></tr>
-<tr><td>남은 개발이 얼마나 되나 (①)</td><td><b>6 검증 단계</b>: TRL, 완료 단계와 다음 계획</td></tr>
-<tr><td>우리 회사 얘기인가, 국내 수요, 경제성 (②③)</td><td><b>7 이런 기업에 필요합니다</b>: 대상 기업과 적용 상황, 국내 문제 크기 숫자(연도), 기대 효과</td></tr>
-<tr><td>설비·적용 요건·인허가 (④)</td><td><b>8 적용 방법</b></td></tr>
-<tr><td>권리 상태·기준일·청구항 (⑥)</td><td><b>9 권리 핵심</b>: 상태 칩, 청구항 요지, 기준일. 발행 직전 특허DB 재조회</td></tr>
-<tr><td>노하우·데이터·실시권 (⑤)</td><td><b>10 이전 범위</b>: 항목별 포함/협의, 실시 형태</td></tr>
-<tr><td>누구에게 연락하나</td><td><b>1 헤더 · 11 문의</b></td></tr>
-</table>
-<p>항목은 기술을 먼저 설명하고, 그 기술이 어떤 기업에 필요하고 어떻게 쓰일 수 있는지를 이어서 보여 주는 순서로 배치했습니다: 이것이 무엇인가(제목·핵심 가치) → 어떤 기술인가(기술 설명) → 그것을 뒷받침하는 근거(대표 그림·성능 비교·검증 단계) → 누구에게 어떻게 쓰이나(이런 기업에 필요합니다·적용 방법) → 무엇을 받을 수 있나(권리 핵심·이전 범위·문의). 어떤 기술인지 먼저 설명하고 그림과 성능 숫자가 뒷받침해야 기술을 이해하기 쉽고, 기술을 이해한 뒤에 대상 기업을 읽어야 설득력이 생깁니다. 또 대상 기업과 적용 방법이 붙어 있어 도입 판단이 한자리에서 끝납니다. 대표가 10초 안에 "우리 회사 얘기인가"를 판단하는 몫은 제목·핵심 가치가 맡으므로, 이 칸과 "이런 기업에 필요합니다"는 전문용어 없이 씁니다. 나머지 항목은 굵은 요약 1줄 + 설명 2문장 이내로 씁니다. 다른 SMK 문구·통계·그림 복사는 금지하고(⑦), 모든 분야에 같은 11개 항목을 씁니다. 항목별 작성 방법은 <a href="items.html">작성 항목</a>에 정리했습니다.</p>
-
-<h2>4. 검토했지만 최종적으로 뺀 항목</h2>
-<p>기업이 궁금해할 만하거나 다른 기관 SMK에 흔히 있는 항목도 검토했습니다. 아래 항목은 앞면에서 빼고, 필요한 경우 다른 자료로 옮겼습니다.</p>
-<table>
-<tr><th>검토한 항목</th><th>뺀 이유</th><th>대신</th></tr>
-<tr><td>시장 동향 (세계 시장 규모 + 그래프)</td><td>기술과 연결이 약하고 자료가 오래되기 쉬우며, 다른 SMK에서 복사되는 일이 잦았습니다.</td><td>7번에 대상 기업이 겪는 문제 크기를 보여 주는 국내 숫자 2~3개</td></tr>
-<tr><td>응용 분야 사진</td><td>사진만으로는 어떤 기업이 왜 써야 하는지 알 수 없고, 재사용 사례가 있었습니다.</td><td>7번 대상 기업과 적용 상황, 8번 적용 방법</td></tr>
-<tr><td>지원사업 연계</td><td>창업기업에는 관심 사항이지만, 기관이 연계를 보장할 수 없습니다. 적어 두었다가 연계가 안 되면 "왜 안 되냐"는 분쟁 소지가 있습니다.</td><td>상담 때 담당자가 개별 안내</td></tr>
-<tr><td>기술료·기술가격</td><td>기업이 궁금해하는 정보지만 기술과 기업마다 협상으로 정해지고, 앞면에 적으면 협상 폭이 좁아집니다.</td><td>상담</td></tr>
-<tr><td>QR (시험 조건·심사 경과·유사특허 보기)</td><td>앞면을 단순하게 하고, 링크 관리 부담을 줄이기 위해 뺐습니다.</td><td>상세 분석 시트를 상담 때 제공</td></tr>
-<tr><td>심사 경과 상세</td><td>통지서 요지까지 쓰면 한 장에 들어가지 않고 해석이 필요합니다.</td><td>9번에 한 마디 칩, 상세는 상세 분석 시트</td></tr>
-<tr><td>유사특허(기술 지형)</td><td>해석과 설명이 필요한 정보라 앞면에서 오해를 부를 수 있습니다.</td><td>상세 분석 시트</td></tr>
-<tr><td>해외 출원·분쟁 이력</td><td>대부분 국내 출원만 있어 칸이 비는 경우가 많습니다.</td><td>상세 분석 시트</td></tr>
-<tr><td>무효 가능성·회피설계(FTO)</td><td>공개 자료에 적으면 권리의 약점을 드러내게 됩니다.</td><td>NDA 후 실사 보고서</td></tr>
-<tr><td>기술이전 절차</td><td>모든 SMK에 똑같은 내용이라 장마다 넣을 필요가 없습니다.</td><td>자료집 공통 안내 1장</td></tr>
-<tr><td>하단 출처 줄</td><td>앞면 공간을 차지하고 읽는 사람에게 필요한 정보는 연도입니다.</td><td>숫자 옆에 연도만, 출처는 작성 기록에 보관</td></tr>
-<tr><td>사업명·특구명 고정 문구</td><td>양식을 다른 사업에도 쓸 수 있게 했습니다.</td><td>필요하면 자료집 표지·공통 안내</td></tr>
-</table>
-
+<div class="next"><span>다음 단계</span><a href="plan.html">2단계 신규 SMK 기획: 이 문제들을 바탕으로 어떤 항목을 검토하고 반영했는지 →</a></div>
 </main>
+<script>
+document.querySelectorAll('[data-k]').forEach(function(el){
+  function on(v){ document.querySelectorAll('[data-k="'+el.dataset.k+'"]').forEach(function(x){x.classList.toggle('on',v);}); }
+  el.addEventListener('mouseenter',function(){on(true);}); el.addEventListener('mouseleave',function(){on(false);});
+  el.addEventListener('click',function(){on(true); setTimeout(function(){on(false);},1500);});
+});
+</script>
 <footer>SMK 작성 가이드 (2026.12.01 기준)</footer>
 </body>
 </html>
